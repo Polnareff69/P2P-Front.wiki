@@ -47,3 +47,22 @@ U-Market proporciona un *mercado seguro y dinámico* donde los estudiantes puede
 | *Juan José Villa*        | Tester, Desarrollador Backend |
 
 ---
+
+## 🛠 Tecnología Utilizada
+
+| Componente  | Tecnología |
+|------------|------------|
+| *Frontend* | Flutter Framework |
+| *Backend*  | FastAPI |
+| *Base de Datos* | PostgreSQL |
+
+---
+
+## 📩 Contacto
+
+Para consultas, puedes escribir a *[jaosornob@eafit.edu.co](mailto:jaosornob@eafit.edu.co)*.
+
+Desarrollado como parte de *Proyecto Integrador 2* en la *Universidad EAFIT*.
+
+---
+
