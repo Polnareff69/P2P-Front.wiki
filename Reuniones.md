@@ -6,4 +6,4 @@
 
 ![WhatsApp Image 2025-02-11 at 15 08 19_fe734b76](https://github.com/user-attachments/assets/e8ec83f7-550a-4b85-a802-3a33c038718a)
 
-![](Imagen de WhatsApp 2025-02-11 a las 18.32.15_39eb2bc0)]
+![Imagen de WhatsApp 2025-02-11 a las 18.32.15_39eb2bc0]()
