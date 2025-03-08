@@ -60,7 +60,7 @@ U-Market proporciona un *mercado seguro y dinámico* donde los estudiantes puede
 
 ## 📩 Contacto
 
-Para consultas, puedes escribir a *[jaosornob@eafit.edu.co](mailto:jaosornob@eafit.edu.co)*.
+Para consultas, puedes escribir a *[aarangom1@eafit.edu.co](aarangom1@eafit.edu.co)*.
 
 Desarrollado como parte de *Proyecto Integrador 2* en la *Universidad EAFIT*.
 
