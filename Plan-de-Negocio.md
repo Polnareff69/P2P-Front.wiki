@@ -15,7 +15,7 @@ U-Market es una aplicación de comercio diseñada para estudiantes universitario
 
 ### Historia y Antecedentes
 
-U-Market surge de la necesidad de los estudiantes de comprar y vender productos de segunda mano de manera fácil, segura y sin intermediarios externos. La aplicación facilita la interacción dentro de la comunidad universitaria, reduciendo costos y promoviendo la reutilización de bienes.
+U-Market surge de la necesidad de los estudiantes de comprar y vender productos de manera fácil, segura y sin intermediarios externos. La aplicación facilita la interacción dentro de la comunidad universitaria, reduciendo costos y promoviendo la reutilización de bienes.
 
 ### Misión y Visión
 
