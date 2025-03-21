@@ -190,7 +190,7 @@ El sistema debe ser flexible y fácil de modificar para futuras mejoras y expans
 ![image](https://github.com/user-attachments/assets/350cca2a-db32-43b5-8e68-21a0345812c5)
 
 # 5. Diagrama de Componentes
-![image](https://github.com/user-attachments/assets/4e3d766d-0fc6-463f-bee9-a7a454fa30a9)
+![image](https://github.com/user-attachments/assets/4546c3da-6698-40ff-9a6e-55cd079b8caa)
 
 # 6. Diagrama de Entidades
 ![image](https://github.com/user-attachments/assets/7035a4ce-9a8e-4842-97cd-8d7147d3e31d)
