@@ -1,6 +1,4 @@
-# 1. Estructura del proyecto:
-
-El sistema ofrecerá funcionalidades esenciales para facilitar la interacción entre compradores y vendedores, integrando herramientas de seguridad y geolocalización para optimizar las transacciones.  
+# 1. Estructura del proyecto: 
 
 ## **Funcionalidades Incluidas (MVP)**  
 Las funcionalidades clave dentro del **Producto Mínimo Viable (PMV)** incluyen:  
