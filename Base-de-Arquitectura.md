@@ -21,7 +21,7 @@
 
 **Models.py** (modelos de base de datos)
 
-##Database:
+**Database:**
 
 **SQLite3** (utilizado por defecto en Django)
 
