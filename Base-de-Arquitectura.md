@@ -1,5 +1,5 @@
 # 1. Estructura del proyecto:
-##1. Componentes Actuales en tu Diagrama:
+## 1. Componentes Actuales en tu Diagrama:
 **Authentication →** (En Django: django.contrib.auth)
 
 **Account →** (En Django: Modelos de Usuarios)
@@ -10,7 +10,7 @@
 
 **Auction →** (Modelo específico: Subasta)
 
-##2. Arquitectura adaptada con Django (MVT):
+## 2. Arquitectura adaptada con Django (MVT):
 **Frontend:**
 
 **Templates HTML/CSS/JS** (generados desde vistas)
