@@ -11,17 +11,17 @@
 **Auction →** (Modelo específico: Subasta)
 
 ## 2. Arquitectura adaptada con Django (MVT):
-**Frontend:**
+### Frontend:
 
 **Templates HTML/CSS/JS** (generados desde vistas)
 
-**Backend**:
+### Backend:
 
 **Views.py** (controladores/lógica)
 
 **Models.py** (modelos de base de datos)
 
-**Database:**
+### Database:
 
 **SQLite3** (utilizado por defecto en Django)
 
