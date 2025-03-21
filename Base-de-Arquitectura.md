@@ -1,29 +1,4 @@
 # 1. Estructura del proyecto:
-## 1. Componentes Actuales en tu Diagrama:
-**Authentication →** (En Django: django.contrib.auth)
-
-**Account →** (En Django: Modelos de Usuarios)
-
-**Review →** (Modelo específico: Comentarios/Reseñas)
-
-**Publication →** (Modelo específico: Producto/Publicación)
-
-**Auction →** (Modelo específico: Subasta)
-
-## 2. Arquitectura adaptada con Django (MVT):
-### Frontend:
-
-**Templates HTML/CSS/JS** (generados desde vistas)
-
-### Backend:
-
-**Views.py** (controladores/lógica)
-
-**Models.py** (modelos de base de datos)
-
-### Database:
-
-**SQLite3** (utilizado por defecto en Django)
 
 El sistema ofrecerá funcionalidades esenciales para facilitar la interacción entre compradores y vendedores, integrando herramientas de seguridad y geolocalización para optimizar las transacciones.  
 
