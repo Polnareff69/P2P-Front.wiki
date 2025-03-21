@@ -187,7 +187,7 @@ El sistema debe ser flexible y fácil de modificar para futuras mejoras y expans
 - Implementación de configuraciones personalizadas para usuarios.  
 
 # 4. Diagrama de Clase
-![image](https://github.com/user-attachments/assets/19b2ca55-9c43-46b1-9147-4c4c8a51dc06)
+![image](https://github.com/user-attachments/assets/350cca2a-db32-43b5-8e68-21a0345812c5)
 
 # 5. Diagrama de Componentes
 ![image](https://github.com/user-attachments/assets/4e3d766d-0fc6-463f-bee9-a7a454fa30a9)
