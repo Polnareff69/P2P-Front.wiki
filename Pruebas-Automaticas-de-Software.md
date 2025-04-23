@@ -1,1 +1,2 @@
-nza
+|Funcionalidad      |Tipo de prueba     |Justificacion      |
+|-------------------|-------------------|-------------------|
