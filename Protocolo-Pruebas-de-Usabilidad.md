@@ -1,5 +1,3 @@
-# Protocolo de Investigación de Usuarios
-
 ## Nombre del Proyecto
 U-Market: Plataforma de Comercio para Estudiantes Universitarios
 
