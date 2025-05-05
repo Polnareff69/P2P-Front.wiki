@@ -143,30 +143,6 @@ U-Market es una aplicación móvil que permite a los estudiantes universitarios 
 
 ---
 
-Este documento está diseñado para reflejar información realista y adaptada a la plataforma.  
-Puedes copiarlo directamente en la wiki de GitHub sin necesidad de ajustes adicionales en el formato.  
-Si necesitas más detalles o algún ajuste específico, dime y lo modifico. 🚀
-Con este formato en Markdown, se verá correctamente formateado en la wiki de GitHub.
-
-
-2/2
-
-
-
-
-
-
-You said:
-Damelo completo 
-
-
-ChatGPT said:
-Aquí tienes el Plan de Negocios de U-Market completo en formato Markdown, listo para copiar y pegar en la wiki de GitHub.
-
-markdown
-Copy
-Edit
-# Plan de Negocios: U-Market
 
 ## Resumen Ejecutivo
 
