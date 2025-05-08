@@ -123,6 +123,8 @@ En U-Market tenemos una proyección financiera basada en un promedio esperado de
 | Ingreso por productos destacados | $2.400.000    | $9.600.000    | $43.200.000   |
 | **Total ingresos anuales**       | **$11.040.000** | **$44.160.000** | **$198.720.000** |
 
+## Necesidades de Financiamiento
+
 | Concepto                         | Año 1         | Año 2         | Año 3         |
 |----------------------------------|---------------|---------------|---------------|
 | Desarrollo inicial app           | —             | $2.000.000    | $4.000.000    |
