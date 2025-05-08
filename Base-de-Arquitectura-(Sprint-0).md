@@ -40,6 +40,6 @@ https://www.figma.com/board/MriAZGsSw9WTin6UbEBWlI/Diagramas?node-id=0-1&p=f&t=Z
 
 Se tiene esperado que el desarrollo del MVP se logre entregar el 15 de mayo en el sprint 3. Se usará como prueba piloto la universidad EAFIT y se espera que la mayoría de los estudiantes hagan uso de la APP y que se dé un incremento potencial en su uso.
 
-## Documento base: 
+## Documento base: [Base de arquitectura.docx](https://github.com/user-attachments/files/20106301/Base.de.arquitectura.docx)
 
 
