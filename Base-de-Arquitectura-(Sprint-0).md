@@ -29,7 +29,8 @@ https://www.figma.com/board/MriAZGsSw9WTin6UbEBWlI/Diagramas?node-id=0-1&p=f&t=Z
 
 - **Vista Lógica - Diagrama Entidad-Relación (Modelo de datos o de persistencia)**
 
-El diagrama entidad-relación forma parte de los diagramas generales del sistema y está disponible en el mismo enlace de Figma mencionado anteriormente.
+El diagrama entidad-relación esta disponible en:
+https://www.figma.com/board/MriAZGsSw9WTin6UbEBWlI/Diagramas?node-id=0-1&p=f&t=Z5ESHCx5KFZdJzla-0
 
 - **Vista física-Modelo de arquitectura (C4, componentes, despliegue)**
 
