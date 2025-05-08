@@ -10,7 +10,9 @@ U-Market es una aplicación de comercio diseñada para estudiantes universitario
 - **Alejandro Arango**
 - **Juan José Muñoz**
 
-## Descripción del Negocio
+-----------
+
+## 1. Descripción del Negocio
 
 ### Historia y Antecedentes
 
@@ -66,19 +68,19 @@ U-Market es una aplicación móvil que permite a los estudiantes universitarios 
 - Conexión exclusiva entre estudiantes de una misma universidad.
 - Posibilidad de pagos digitales y verificaciones de identidad.
 
-## Ciclo de Vida del Producto
+### Ciclo de Vida del Producto
 
 1. **Lanzamiento:** Desarrollo y prueba piloto en una universidad.
 2. **Expansión:** Implementación en múltiples universidades.
 3. **Consolidación:** Ampliación de funciones como pagos integrados y servicio de mensajería interno.
 
-### Implementación
+## Implementación
 
 - **Desarrollo tecnológico:** Creación y optimización de la aplicación.
 - **Alianzas estratégicas:** Colaboraciones con universidades para facilitar la adopción.
 - **Marketing digital:** Campañas dirigidas a estudiantes a través de redes sociales y eventos universitarios.
 
-### Riesgos y Contingencias
+## Riesgos y Contingencias
 
 - **Baja adopción inicial:** Estrategias de incentivos y embajadores universitarios.
 - **Problemas de seguridad:** Implementación de verificaciones y sistemas de moderación.
@@ -101,7 +103,7 @@ U-Market es una aplicación móvil que permite a los estudiantes universitarios 
 ### Estrategia de Precios
 
 - **Publicación gratuita** de productos.
-- Opciones de pago por destacar anuncios.
+- Opciones de pago por destacar productos.
 - Comisión por transacciones seguras dentro de la plataforma.
 
 ## Finanzas
