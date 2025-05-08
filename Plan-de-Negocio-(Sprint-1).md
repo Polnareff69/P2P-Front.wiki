@@ -31,7 +31,7 @@ U-Market surge de la necesidad de los estudiantes de comprar y vender productos 
 - **Sostenibilidad:** Promoción de la reutilización de productos.
 - **Innovación:** Uso de tecnología para mejorar la experiencia del usuario.
 
-## Análisis del Mercado
+## 2. Análisis del Mercado
 
 ### Investigación de Mercado
 
@@ -55,7 +55,7 @@ U-Market se enfoca en estudiantes que buscan precios accesibles, productos de ca
 - **OLX:** Plataforma de segunda mano, pero con un enfoque general y sin segmentación universitaria.
 - **Grupos de WhatsApp/Telegram:** Informales y sin control de calidad o seguridad en las transacciones.
 
-## Producto o Servicio
+## 3. Producto o Servicio
 
 ### Descripción del Producto/Servicio
 
@@ -74,19 +74,19 @@ U-Market es una aplicación móvil que permite a los estudiantes universitarios 
 2. **Expansión:** Implementación en múltiples universidades.
 3. **Consolidación:** Ampliación de funciones como pagos integrados y servicio de mensajería interno.
 
-## Implementación
+## 4. Implementación
 
 - **Desarrollo tecnológico:** Creación y optimización de la aplicación.
 - **Alianzas estratégicas:** Colaboraciones con universidades para facilitar la adopción.
 - **Marketing digital:** Campañas dirigidas a estudiantes a través de redes sociales y eventos universitarios.
 
-## Riesgos y Contingencias
+## 5. Riesgos y Contingencias
 
 - **Baja adopción inicial:** Estrategias de incentivos y embajadores universitarios.
 - **Problemas de seguridad:** Implementación de verificaciones y sistemas de moderación.
 - **Competencia fuerte:** Diferenciación a través de funcionalidades específicas para estudiantes.
 
-## Estrategia de Marketing y Ventas
+## 6. Estrategia de Marketing y Ventas
 
 ### Plan de Marketing
 
@@ -106,16 +106,16 @@ U-Market es una aplicación móvil que permite a los estudiantes universitarios 
 - Opciones de pago por destacar productos.
 - Comisión por transacciones seguras dentro de la plataforma.
 
-## Finanzas
+## 7. Finanzas
 
 ### Presupuesto Pre-Operación
 
 | Concepto                | Costo Estimado (COP) |
-|-------------------------|---------------------|
-| Desarrollo de la app    | 25.000.000         |
-| Diseño UI/UX            | 5.000.000          |
-| Hosting y servidores    | 3.000.000          |
-| Dominio y certificación SSL | 500.000       |
+|-------------------------|----------------------|
+| Desarrollo de la app    | 25.000.000           |
+| Diseño UI/UX            | 5.000.000            |
+| Hosting y servidores    | 3.000.000            |
+| Dominio y certificación SSL | 500.000          |
 | Marketing inicial       | 7.000.000          |
 | Total                   | **40.500.000**     |
 
