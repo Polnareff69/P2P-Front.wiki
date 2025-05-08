@@ -1,18 +1,3 @@
-# DOCUMENTO BASE DE ARQUITECTURA
-
-**APP Comercio Universitario**
-
-## Revisión:
-
-1.0
-
-| **HISTORIAL DE CAMBIOS** | | | |
-|---|---|---|---|
-| **Fecha** | **Descripción** | **Realizado por** | **Revisión** |
-| 08/05/2025 | Creación del documento | Equipo de desarrollo | 1.0 |
-
-## CONTENIDOS
-
 ### 1. **ALCANCE**
 
 El alcance al que queremos llegar es desarrollar una APP móvil que facilite el comercio entre estudiantes universitarios, usando funcionalidades innovadoras como la ubicación en tiempo real, un sistema de subastas y domicilios. Enfocado al público universitario y contará con tres usuarios principales: Estudiantes emprendedores, estudiantes usuarios y administrador, cada uno con sus funcionalidades específicas.
