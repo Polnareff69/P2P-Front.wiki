@@ -8,7 +8,6 @@ U-Market es una aplicación de comercio diseñada para estudiantes universitario
 
 - **Sebastián Granda**
 - **Alejandro Arango**
-- **Juan José Villa**
 - **Juan José Muñoz**
 
 ## Descripción del Negocio
@@ -34,7 +33,7 @@ U-Market surge de la necesidad de los estudiantes de comprar y vender productos 
 
 ### Investigación de Mercado
 
-Estudios indican que un alto porcentaje de estudiantes universitarios buscan opciones asequibles para adquirir bienes como libros, electrónicos, ropa y muebles. La tendencia de las plataformas de segunda mano ha crecido en los últimos años, pero pocas están enfocadas en nichos específicos como el ámbito universitario.
+Estudios indican que un alto porcentaje de estudiantes universitarios buscan opciones asequibles para adquirir bienes como libros, electrónicos, ropa y comida. La tendencia de las plataformas de segunda mano ha crecido en los últimos años, pero pocas están enfocadas en nichos específicos como el ámbito universitario.
 
 ### Segmentación del Mercado
 
