@@ -1,8 +1,3 @@
-# Definición de Producto
-
-
-
----
 
 ## Sección 1. Generalidades del proyecto
 
