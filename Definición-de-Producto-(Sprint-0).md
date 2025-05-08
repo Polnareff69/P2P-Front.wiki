@@ -1,10 +1,6 @@
 # Definición de Producto
 
-**Proyecto:** U-Market  
-**Versión:** 1.0  
-**Universidad:** EAFIT  
-**Departamento:** Informática y Sistemas  
-**Curso:** Proyecto Integrador 2  
+
 
 ---
 
@@ -116,4 +112,7 @@ La aplicación está diseñada para:
 - [Ver prototipo en Figma](https://www.figma.com/design/h0PWaSSYjp95pe3QlIyTQj/Prototipo?node-id=0-1&p=f&t=N5wPuIgeuCkzjvUE-0)
 
 ---
+
+## Documento base: [Definición de producto.docx](https://github.com/user-attachments/files/20103231/Definicion.de.producto.docx)
+
 
