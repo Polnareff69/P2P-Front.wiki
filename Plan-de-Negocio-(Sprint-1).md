@@ -66,7 +66,7 @@ U-Market es una aplicación móvil que permite a los estudiantes universitarios 
 - Conexión exclusiva entre estudiantes de una misma universidad.
 - Posibilidad de pagos digitales y verificaciones de identidad.
 
-### Ciclo de Vida del Producto
+## Ciclo de Vida del Producto
 
 1. **Lanzamiento:** Desarrollo y prueba piloto en una universidad.
 2. **Expansión:** Implementación en múltiples universidades.
