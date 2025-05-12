@@ -1,7 +1,8 @@
 ## Iinformacion de prototipo
+---
 
-### **Tipo de prototipo**: Funcional
+ **Tipo de prototipo**: Funcional
 
-### **Herramineta Utilizada**: Android Studio
+ **Herramineta Utilizada**: Android Studio
 
 
