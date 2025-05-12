@@ -1,4 +1,4 @@
-## Metodologia
+### Metodologia
 ---
 
 Se entrevistaran a estuduantes de las universidades para que logren probar y dar su opinion de la applicacion creada.
