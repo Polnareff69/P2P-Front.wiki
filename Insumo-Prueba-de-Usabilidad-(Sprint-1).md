@@ -22,11 +22,27 @@ Se entrevistaran a estuduantes de las universidades para que logren probar y dar
 * Crear catalogo
 * Subir producto 
 * Visualisar producto
-* 
 
 ### 3. Objetivo de la prueba 
 
 * Validacion de el correcto funcionamiento de tolas las funcionalidades propuestas.
+
+### Insumo de prueba funcional
+
+### Caso de Prueba: Agregar producto al carrito
+
+| Campo               | Descripción                                                                 |
+|---------------------|-----------------------------------------------------------------------------|
+| **ID de prueba**    | PF-000                                                                      |
+| **Nombre de la prueba** | Peuba de U-Market                                                       |
+| **Módulo**          | APP                                                                         |
+| **Precondiciones**  | **Usuatio:** test@gamil.com **Contraseña:** test000                         |
+| **Datos de prueba** | Producto: "Camiseta"<br>Nombre de tienda: "MarketTest"<br>                      |
+| **Pasos para ejecutar** | 1. Iniciar sesión con el usuario de prueba <br> 2. Ir al creador de catálogo <br> 3. Seleccionar "Subir producto" <br> 4. Iniciar sesion con el usuario de prueba (Estudiante) <br> 5. Visualisar catalogo |
+| **Resultado esperado** | El producto se muestra en el catalogo con su descripcion y precio        |
+| **Resultado obtenido** | _(Se completa al realizar la prueba)_                                    |
+| **Estado**          | _(Aprobado / Fallido)_                                                      |
+
 
 
 
