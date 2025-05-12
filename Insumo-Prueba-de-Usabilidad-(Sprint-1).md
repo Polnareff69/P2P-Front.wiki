@@ -5,7 +5,7 @@ Se entrevistaran a estuduantes de las universidades para que logren probar y dar
 * **Tipo de prueba:** Funcional
 * **Tipo de despliegue:** Andriod Studio (Emumador)
 * **Evaluar:** Funcionalidades, posibles bugs, elementos clave
-* **Repositorios del producto:** 
+* **Repositorios del producto:** https://github.com/Polnareff69/P2P-Front/tree/Uchiha (Front) https://github.com/Polnareff69/P2P-Back/tree/Polnareff (Back)
 
 ### 2. Datos en los que se baso la interfas
 
@@ -22,7 +22,7 @@ Se entrevistaran a estuduantes de las universidades para que logren probar y dar
 * Crear catalogo
 * Subir producto 
 * Visualisar producto
-*
+* 
 
 ### 3. Objetivo de la prueba 
 
