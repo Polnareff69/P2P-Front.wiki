@@ -5,6 +5,7 @@ Se entrevistaran a estuduantes de las universidades para que logren probar y dar
 * **Tipo de prueba:** Funcional
 * **Tipo de despliegue:** Andriod Studio (Emumador)
 * **Evaluar:** Funcionalidades, posibles bugs, elementos clave
+* **Repositorios del producto:** 
 
 ### 2. Datos en los que se baso la interfas
 
@@ -17,7 +18,11 @@ Se entrevistaran a estuduantes de las universidades para que logren probar y dar
 
 * Register
 * Login
-* 
+* Creacion de empreza
+* Crear catalogo
+* Subir producto 
+* Visualisar producto
+*
 
 ### 3. Objetivo de la prueba 
 
