@@ -20,7 +20,7 @@
 
 ## 7. Finanzas
 
-(Los valores usados para esta seccion son hipoteticos y realistas, basados en nuestro conocimiento y contecto actual)
+(Los valores usados para esta seccion son hipoteticos, generosos y realistas, basados en nuestro conocimiento y contexto actual)
 
 ### Presupuesto Pre-Operacional
 
@@ -37,9 +37,9 @@
 | VIAJES                     | $0                               | $0                                     | 
 | **TOTAL**                  | **$2.200.000**                   | **$0**                                 |
 
-### Presupuesto de la operacion 
+### Presupuesto de la Operacion 
 
-* Costos fijos 
+* Costos Fijos 
 
 | **Rubro**                 | **Valor mensual (COP)** |
 |---------------------------|--------------------------|
@@ -49,7 +49,7 @@
 | Soporte técnico mínimo    | $100.000                 |
 | **Total fijo mensual**    | **$395.000**             |
 
-* Costos variables
+* Costos Variables
 
 | **Rubro**                 | **Valor por cliente (COP)** |
 |---------------------------|-----------------------------|
@@ -57,3 +57,49 @@
 | Mantenimiento app         | $500                        |
 | Costo plataforma (uso)    | $0 (autogestionada)         |
 | **Total variable**        | **$1.500**                  |
+
+### Primer año de Operacion
+
+* Tipo de Producto o Servicio y Valor por Unidad o Cliente
+
+| **Producto o Servicio**                             | **Valor por Unidad o Cliente (COP)** |
+|-----------------------------------------------------|--------------------------------------|
+| Publicación de producto en el marketplace           | $0 (freemium)                        |
+| Publicación destacada (servicio Premium)            | $3.000                               |
+| Vitrina digital para microempresas universitarias   | $20.000/mes                          |
+| Publicidad segmentada dentro del app                | $15.000/semana                       |
+
+* Proyección Mensual del Primer Año de Operación
+
+| **Mes** | **Clientes** | **Ingresos (COP)** | **Egresos (COP)** | **Utilidad (COP)** |
+|--------:|-------------:|-------------------:|------------------:|-------------------:|
+| 1       | 20           | $60.000            | $395.000          | -$335.000          |
+| 2       | 40           | $120.000           | $395.000          | -$275.000          |
+| 3       | 60           | $180.000           | $395.000          | -$215.000          |
+| 4       | 80           | $240.000           | $395.000          | -$155.000          |
+| 5       | 100          | $300.000           | $395.000          | -$95.000           |
+| 6       | 150          | $450.000           | $395.000          | $55.000            |
+| 7       | 200          | $600.000           | $395.000          | $205.000           |
+| 8       | 250          | $750.000           | $395.000          | $355.000           |
+| 9       | 300          | $900.000           | $395.000          | $505.000           |
+| 10      | 350          | $1.050.000         | $395.000          | $655.000           |
+| 11      | 400          | $1.200.000         | $395.000          | $805.000           |
+| 12      | 500          | $1.500.000         | $395.000          | $1.105.000         |
+
+### Balance y Punto de Equilibrio
+
+graph LR
+    Enero["Enero: Ingresos 60K, Egresos 395K"]
+    Febrero["Febrero: Ingresos 120K"]
+    Marzo["Marzo: Ingresos 180K"]
+    Abril["Abril: Ingresos 240K"]
+    Mayo["Mayo: Ingresos 300K"]
+    Junio["Junio: Ingresos 450K (Break-even mensual)"]
+    Julio["Julio: Ingresos 600K"]
+    Agosto["Agosto: Ingresos 750K"]
+    Septiembre["Septiembre: Ingresos 900K (Break-even acumulado)"]
+    Octubre["Octubre: Ingresos 1.050K"]
+    Noviembre["Noviembre: Ingresos 1.200K"]
+    Diciembre["Diciembre: Ingresos 1.500K"]
+
+    Enero --> Febrero --> Marzo --> Abril --> Mayo --> Junio --> Julio --> Agosto --> Septiembre --> Octubre --> Noviembre --> Diciembre
