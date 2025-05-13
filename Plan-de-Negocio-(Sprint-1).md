@@ -90,3 +90,24 @@
 
 * **Punto de equilibrio mensual:** Se alcanza en el **mes 6**, cuando los ingresos superan por primera vez los egresos fijos de $395.000.
 * **Punto de equilibrio acumulado:** Se logra entre los **meses 8 y 9**, cuando el flujo acumulado deja de ser negativo y pasa a positivo.
+
+
+```mermaid
+line
+    title Ingresos vs Egresos - Año 1
+    x-axis Meses
+    y-axis Valor (COP)
+    legend Ingresos Egresos
+
+    "Enero" : 60000, 395000
+    "Febrero" : 120000, 395000
+    "Marzo" : 180000, 395000
+    "Abril" : 240000, 395000
+    "Mayo" : 300000, 395000
+    "Junio" : 450000, 395000
+    "Julio" : 600000, 395000
+    "Agosto" : 750000, 395000
+    "Septiembre" : 900000, 395000
+    "Octubre" : 1050000, 395000
+    "Noviembre" : 1200000, 395000
+    "Diciembre" : 1500000, 395000
