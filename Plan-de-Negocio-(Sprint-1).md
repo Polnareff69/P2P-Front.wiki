@@ -94,20 +94,6 @@
 
 ```mermaid
 pie
-    title Ingresos vs Egresos - Año 1
-    x-axis Meses
-    y-axis Valor (COP)
-    legend Ingresos Egresos
-
-    "Enero" : 60000, 395000
-    "Febrero" : 120000, 395000
-    "Marzo" : 180000, 395000
-    "Abril" : 240000, 395000
-    "Mayo" : 300000, 395000
-    "Junio" : 450000, 395000
-    "Julio" : 600000, 395000
-    "Agosto" : 750000, 395000
-    "Septiembre" : 900000, 395000
-    "Octubre" : 1050000, 395000
-    "Noviembre" : 1200000, 395000
-    "Diciembre" : 1500000, 395000
+    title Balance Anual Ingresos vs Egresos
+    "Ingresos Totales (COP $9.9M)" : 9900000
+    "Egresos Totales (COP $4.74M)" : 4740000
