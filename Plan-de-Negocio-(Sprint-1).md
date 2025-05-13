@@ -93,7 +93,7 @@
 
 
 ```mermaid
-line
+pie
     title Ingresos vs Egresos - Año 1
     x-axis Meses
     y-axis Valor (COP)
