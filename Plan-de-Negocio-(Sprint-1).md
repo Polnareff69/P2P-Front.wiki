@@ -22,9 +22,9 @@
 
 (Los valores usados para esta seccion son hipoteticos y realistas, basados en nuestro conocimiento y contecto actual)
 
-## Presupuesto Pre-Operacional
+### Presupuesto Pre-Operacional
 
-| **RUBROS**                  | **Propio (equipo emprendedor)** | **Otras fuentes (semillero + beca U)** |
+| **RUBROS**                 | **Propio (equipo emprendedor)**  | **Otras fuentes**                      |
 |----------------------------|----------------------------------|----------------------------------------|
 | PERSONAL                   | $0                               | $0                                     | 
 | EQUIPOS                    | $2.000.000                       | $0                                     | 
@@ -36,4 +36,15 @@
 | SERVICIOS TÉCNICOS         | $0                               | $0                                     |
 | VIAJES                     | $0                               | $0                                     | 
 | **TOTAL**                  | **$2.200.000**                   | **$0**                                 |
+
+### Presupuesto de la operacion 
+
+| **Rubro**                 | **Valor mensual (COP)** |
+|---------------------------|--------------------------|
+| Servidor (hosting VPS)    | $80.000                  |
+| Dominio web               | $15.000                  |
+| Marketing mensual         | $200.000                 |
+| Soporte técnico mínimo    | $100.000                 |
+| **Total fijo mensual**    | **$395.000**             |
+
 
