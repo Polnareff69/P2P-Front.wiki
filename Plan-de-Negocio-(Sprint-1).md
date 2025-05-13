@@ -22,6 +22,8 @@
 
 (Los valores usados para esta seccion son hipoteticos y realistas, basados en nuestro conocimiento y contecto actual)
 
+## Presupuesto Pre-Operacional
+
 | **RUBROS**                  | **Propio (equipo emprendedor)** | **Otras fuentes (semillero + beca U)** |
 |----------------------------|----------------------------------|----------------------------------------|
 | PERSONAL                   | $0                               | $0                                     | 
