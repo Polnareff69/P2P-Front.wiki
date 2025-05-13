@@ -39,6 +39,8 @@
 
 ### Presupuesto de la operacion 
 
+* Costos fijos 
+
 | **Rubro**                 | **Valor mensual (COP)** |
 |---------------------------|--------------------------|
 | Servidor (hosting VPS)    | $80.000                  |
@@ -47,4 +49,11 @@
 | Soporte técnico mínimo    | $100.000                 |
 | **Total fijo mensual**    | **$395.000**             |
 
+* Costos variables
 
+| **Rubro**                 | **Valor por cliente (COP)** |
+|---------------------------|-----------------------------|
+| Soporte extra             | $1.000                      |
+| Mantenimiento app         | $500                        |
+| Costo plataforma (uso)    | $0 (autogestionada)         |
+| **Total variable**        | **$1.500**                  |
