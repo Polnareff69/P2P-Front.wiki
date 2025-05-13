@@ -91,9 +91,5 @@
 * **Punto de equilibrio mensual:** Se alcanza en el **mes 6**, cuando los ingresos superan por primera vez los egresos fijos de $395.000.
 * **Punto de equilibrio acumulado:** Se logra entre los **meses 8 y 9**, cuando el flujo acumulado deja de ser negativo y pasa a positivo.
 
+![ingresos_vs_egresos](https://github.com/user-attachments/assets/40043089-1bcc-4473-abbc-ac1b1f707c1d)
 
-```mermaid
-pie
-    title Balance Anual Ingresos vs Egresos
-    "Ingresos Totales (COP $9.9M)" : 9900000
-    "Egresos Totales (COP $4.74M)" : 4740000
