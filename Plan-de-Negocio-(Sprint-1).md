@@ -23,6 +23,7 @@
 (Los valores usados para esta seccion son hipoteticos y realistas, basados en nuestro conocimiento y contecto actual)
 
 | **RUBROS**                  | **Propio (equipo emprendedor)** | **Otras fuentes (semillero + beca U)** | 
+---------------------------------------------------------------------------------------------------------
 | PERSONAL                   | $0                               | $0                                     | 
 | EQUIPOS                    | $2.000.000                       | $0                                     | 
 | SOFTWARE                   | $0 (open-source)                 | $0                                     | 
