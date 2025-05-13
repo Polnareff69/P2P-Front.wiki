@@ -88,18 +88,5 @@
 
 ### Balance y Punto de Equilibrio
 
-graph LR
-    Enero["Enero: Ingresos 60K, Egresos 395K"]
-    Febrero["Febrero: Ingresos 120K"]
-    Marzo["Marzo: Ingresos 180K"]
-    Abril["Abril: Ingresos 240K"]
-    Mayo["Mayo: Ingresos 300K"]
-    Junio["Junio: Ingresos 450K (Break-even mensual)"]
-    Julio["Julio: Ingresos 600K"]
-    Agosto["Agosto: Ingresos 750K"]
-    Septiembre["Septiembre: Ingresos 900K (Break-even acumulado)"]
-    Octubre["Octubre: Ingresos 1.050K"]
-    Noviembre["Noviembre: Ingresos 1.200K"]
-    Diciembre["Diciembre: Ingresos 1.500K"]
-
-    Enero --> Febrero --> Marzo --> Abril --> Mayo --> Junio --> Julio --> Agosto --> Septiembre --> Octubre --> Noviembre --> Diciembre
+* **Punto de equilibrio mensual:** Se alcanza en el **mes 6**, cuando los ingresos superan por primera vez los egresos fijos de $395.000.
+* **Punto de equilibrio acumulado:** Se logra entre los **meses 8 y 9**, cuando el flujo acumulado deja de ser negativo y pasa a positivo.
