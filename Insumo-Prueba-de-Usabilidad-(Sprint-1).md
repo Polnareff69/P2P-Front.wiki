@@ -14,7 +14,7 @@ Se entrevistaran a estuduantes de las universidades para que logren probar y dar
 * Análisis de patrones de navegación en tiendas online populares entre jóvenes de 18-25 años
 * Mapeo de necesidades específicas del segmento universitario (presupuesto limitado, horarios irregulares)
 
-### Funcionalidades a probar.
+### 3. Funcionalidades a probar.
 
 * Register
 * Login
@@ -23,13 +23,12 @@ Se entrevistaran a estuduantes de las universidades para que logren probar y dar
 * Subir producto 
 * Visualisar producto
 
-### 3. Objetivo de la prueba 
+### 4. Objetivo de la prueba 
 
 * Validacion de el correcto funcionamiento de tolas las funcionalidades propuestas.
 
-### Insumo de prueba funcional
+### 5. Insumo de prueba funcional
 
-### Caso de Prueba: Agregar producto al carrito
 
 | Campo               | Descripción                                                                 |
 |---------------------|-----------------------------------------------------------------------------|
