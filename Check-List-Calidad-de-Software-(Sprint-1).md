@@ -3,17 +3,18 @@
 
 Para garantizar la calidad del código y detectar errores antes de la ejecución, se eligió Pylint como herramienta de análisis estático. Esta decisión se basa en los siguientes criterios:
 
-    Cobertura completa: Pylint detecta errores comunes como variables sin uso, imports innecesarios, errores de sintaxis y lógica, uso incorrecto de tipos y estructuras de control.
+- **Cobertura completa:** Pylint detecta errores comunes como variables sin uso, imports innecesarios, errores de sintaxis y lógica, uso incorrecto de tipos y estructuras de control.
 
-    Cumplimiento de estándares: Refuerza las convenciones del estilo Python (PEP8) y ayuda a mantener una base de código limpia y uniforme.
+- **Cumplimiento de estándares:** Refuerza las convenciones del estilo Python (PEP8) y ayuda a mantener una base de código limpia y uniforme.
 
-    Configurabilidad: Permite personalizar las reglas según los acuerdos del equipo (por ejemplo, activar modo estricto o deshabilitar ciertos chequeos específicos).
+- **Configurabilidad:** Permite personalizar las reglas según los acuerdos del equipo (por ejemplo, activar modo estricto o deshabilitar ciertos chequeos específicos).
 
-    Puntaje de calidad: Genera una puntuación cuantitativa sobre la calidad del código, útil para monitorear mejoras o regresiones.
+- **Puntaje de calidad:** Genera una puntuación cuantitativa sobre la calidad del código, útil para monitorear mejoras o regresiones.
 
-    Integración con CI/CD: Fácil de integrar con pipelines de automatización como GitHub Actions, GitLab CI, Travis CI, etc.
+- **Integración con CI/CD:** Fácil de integrar con pipelines de automatización como GitHub Actions, GitLab CI, Travis CI, etc.
 
-    Compatibilidad con editores: Soporte completo en VS Code, PyCharm y otros IDEs para análisis en tiempo real.
+- **Compatibilidad con editores:** Soporte completo en VS Code, PyCharm y otros IDEs para análisis en tiempo real.
+
 
 La decisión de utilizar Pylint como herramienta de análisis estático la tomamos teniendo en cuenta estas caracteristicas, destacando por su capacidad para garantizar la calidad del código y detectar errores antes de la ejecución, apoyando buenas prácticas de desarrollo. Para el equipo es una herramienta sencilla de utilizar y amigable con el desarrollador.
 
