@@ -13,7 +13,7 @@
 
 # Bugs detectados en código backend (servicios de empresa, usuarios, productos y subastas)
 
-| **Funcionalidad**                        | **Posible Bug / Riesgo**                                                                                                      | **Descripción**                                                                                          |
+| **Funcionalidad**                        | ** Bug / Error**                                                                                                      | **Descripción**                                                                                          |
 |-----------------------------------------|------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|
 | `companyService.createCompanyWithUser` | Error si `user_repo.get_by_name()` no encuentra usuario (retorna None)                                                       | No se maneja excepción o validación si el usuario no existe; al intentar acceder a `user.UserId` lanzará excepción. |
 |                                         | Posible sobrescritura sin transacción en actualización del rol                                                              | Si la actualización falla, no hay rollback ni control, lo que puede dejar estado inconsistente.          |
