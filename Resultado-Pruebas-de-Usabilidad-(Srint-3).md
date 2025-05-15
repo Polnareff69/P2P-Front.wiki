@@ -55,7 +55,8 @@ Cada pregunta se responde con una escala de 1 a 5:
 
 ---
 
-### 📈 Promedio General SUS
+### Promedio General SUS
 
 **Promedio total (13 usuarios):** `81.5`  
+
 **Interpretación:** Según la escala de Bangor et al., una puntuación superior a **68** indica una **buena experiencia de usuario**. El sistema es percibido como usable, eficiente e intuitivo.
