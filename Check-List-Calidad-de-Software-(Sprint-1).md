@@ -21,64 +21,108 @@ Inicialmente, se está utilizando la configuración por defecto de Pylint, con p
 
 Resultados:
 
-Nombres de clase deben usar PascalCase
+#  Recomendaciones de estilo y correcciones Pylint
 
+## 1. Nombres de clase deben usar PascalCase
+
+```python
+# ❌ Incorrecto
 class companyService:
+```
 
-⚠️ Error Pylint: invalid-name (C0103)
-✅ Sugerencia:
+⚠️ **Error Pylint**: `invalid-name (C0103)`  
+✅ **Sugerencia**:
 
+```python
+# ✅ Correcto
 class CompanyService:
+```
 
-Métodos sin decorador @staticmethod o @classmethod
-Todos los métodos definidos no usan self ni cls, por lo tanto deberían tener @staticmethod, o cambiarse a métodos de instancia si usarán self.
+---
 
-⚠️ Error Pylint: no-self-use (R0201)
+## 2. Métodos sin decorador `@staticmethod` o `@classmethod`
 
-✅ Solución:
+Todos los métodos definidos no usan `self` ni `cls`, por lo tanto deberían:
 
+- Tener el decorador `@staticmethod`
+
+⚠️ **Error Pylint**: `no-self-use (R0201)`  
+✅ **Solución**:
+
+```python
 @staticmethod
-def createCompanyWithUser(...)
+def createCompanyWithUser(...):
+    ...
+```
 
-Tipos incorrectos en las anotaciones
+---
 
+## 3. Tipos incorrectos en las anotaciones
+
+```python
+# ❌ Incorrecto
 def deleteCompanies(id : uuid):
+```
 
-⚠️ uuid no es un tipo, debe usarse uuid.UUID
-✅ Corrección:
+⚠️ `uuid` **no es un tipo válido por sí solo**  
+✅ **Corrección**:
 
+```python
+# ✅ Correcto
 def delete_companies(id: uuid.UUID):
+```
 
-Variables con nombres en CamelCase
-Ejemplo:
+---
 
+## 4. Variables con nombres en CamelCase
+
+```python
+# ❌ Incorrecto
 companyUpdate = ...
+```
 
-⚠️ Error Pylint: invalid-name (C0103)
-✅ Debe ser company_update
+⚠️ **Error Pylint**: `invalid-name (C0103)`  
+✅ **Debe ser**:
 
-Módulos importados no utilizados
-Si Product no se usa directamente, Pylint marcará esto:
+```python
+# ✅ Correcto
+company_update = ...
+```
 
+---
+
+## 5. Módulos importados no utilizados
+
+```python
+# ❌ Incorrecto (si Product no se usa)
 from Models.products import Product  # unused-import
+```
 
-Archivos no contienen docstring al inicio
-⚠️ Error Pylint: missing-module-docstring (C0114)
+⚠️ **Advertencia**: `unused-import`  
+✅ Elimina la importación si no se usa.
+
+---
+
+## 6. Archivos sin docstring al inicio
+
+⚠️ **Error Pylint**: `missing-module-docstring (C0114)`
+
+✅ **Solución**:
+
+```python
+"""
+Este módulo contiene la lógica de servicios para las compañías.
+"""
+```
 
 Con estos resultados pordemos hacer las modificaciones pertinentes y avanzar en el proyecto con las mejores practicas a continuacion se presenta un resumen de la calidad de software:
 
-<html><body>
-<!--StartFragment--><html><head></head><body>
-Criterio | Cumplido
--- | --
-Se usa una herramienta de análisis estático documentada | ✅
-Se justifica su elección y se describen sus ventajas | ✅
-Se detectan y documentan errores comunes con sugerencias de corrección | ✅
-Falta por aplicar una configuración personalizada (.pylintrc) se hace la prueba con la configuracion pro defecto  | ⚠️
-Se hace seguimiento de estilo, errores y convenciones | ✅
-El formateo automático con herramientas como Black está considerado | ⚠️
-
-</body></html><!--EndFragment-->
-</body>
-</html>
+| Criterio                                                                 | Cumplido |
+|--------------------------------------------------------------------------|----------|
+| Se usa una herramienta de análisis estático documentada                 | ✅       |
+| Se justifica su elección y se describen sus ventajas                    | ✅       |
+| Se detectan y documentan errores comunes con sugerencias de corrección | ✅       |
+| Falta por aplicar una configuración personalizada (.pylintrc); se hace la prueba con la configuración por defecto | ⚠️       |
+| Se hace seguimiento de estilo, errores y convenciones                   | ✅       |
+| El formateo automático con herramientas como Black está considerado     | ⚠️       |
 
