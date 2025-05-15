@@ -35,6 +35,10 @@ Cada pregunta se responde con una escala de 1 a 5:
 
 ---
 
+### Evidencias de las ceremonias
+
+---
+
 ### Resultados SUS 
 
 | Participante     | Rol               | Puntuación SUS (0–100) | Comentario Relevante                                                  |
