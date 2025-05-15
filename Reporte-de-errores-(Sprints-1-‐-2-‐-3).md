@@ -9,7 +9,6 @@
 | Búsqueda de productos      | Los usuarios pueden buscar productos específicos utilizando la barra de búsqueda.                                                              | Implementado             | No se actualiza la lista de resultados si se realiza la misma búsqueda dos veces seguidas; puede estar relacionado con el caché del frontend.                                                                                                                          |
 | Subastas                   | Los usuarios pueden participar en subastas para pujar por productos en tiempo limitado.                                                        | En desarrollo            | Se presentan retrasos en la actualización en tiempo real de las pujas; posible problema en la gestión de eventos WebSocket o sincronización del frontend.                                                                                                            |
                                                                                                         |
-
 ---
 
 # Bugs detectados en código backend (servicios de empresa, usuarios, productos y subastas)
