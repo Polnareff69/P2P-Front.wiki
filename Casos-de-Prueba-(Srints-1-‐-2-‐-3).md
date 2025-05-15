@@ -58,7 +58,7 @@
 | Resultado real      | Catálogo cargado y visible correctamente                |
 | Estado              | ✅ Pasó                                                 |
 
- ### Caso de Prueba 6: Creación de Subasta Exitosa
+ ### Caso de Prueba 6: Creación de Subasta Exitosa (Backend)
 
 | **Campo**           | **Descripción**                                         |
 |---------------------|---------------------------------------------------------|
@@ -69,22 +69,8 @@
 | Resultado esperado  | Subasta creada y visible en la sección de subastas      |
 | Resultado real      | Subasta creada correctamente                            |
 | Estado              | ✅ Pasó                                                 |
-
----
-
-### Caso de Prueba 7: Visualización de Subasta como Usuario
-
-| **Campo**           | **Descripción**                                         |
-|---------------------|---------------------------------------------------------|
-| Caso de prueba      | Visualización de subasta                                |
-| Objetivo            | Comprobar que los usuarios pueden ver subastas activas  |
-| Entradas            | N/A                                                     |
-| Pasos               | 1. Iniciar sesión como usuario<br>2. Ir a "Subastas"<br>3. Ver listado |
-| Resultado esperado  | Lista de subastas activas con productos y precios iniciales |
-| Resultado real      | Subastas mostradas correctamente                        |
-| Estado              | ✅ Pasó                                                 |
-
-### Caso de Prueba 8: Pujar en Subasta Exitosa
+                                            
+### Caso de Prueba 7: Pujar en Subasta Exitosa (Backend)
 
 | **Campo**           | **Descripción**                                         |
 |---------------------|---------------------------------------------------------|
@@ -96,29 +82,30 @@
 | Resultado real      | Pujador actualizado correctamente                       |
 | Estado              | ✅ Pasó                                                 |
 
-### Caso de Prueba 9: Rechazo de Pujas Menores al Monto Actual
+### Caso de Prueba 8: Cierre de Sesión del Usuario
 
 | **Campo**           | **Descripción**                                         |
 |---------------------|---------------------------------------------------------|
-| Caso de prueba      | Validación de puja inferior                             |
-| Objetivo            | Comprobar que no se aceptan pujas menores o iguales al monto actual |
-| Entradas            | Subasta: Laptop Dell<br>Puja: 300.00 (igual al actual)  |
-| Pasos               | 1. Iniciar sesión<br>2. Ir a "Subastas"<br>3. Seleccionar subasta<br>4. Ingresar monto menor o igual<br>5. Intentar confirmar |
-| Resultado esperado  | Mensaje de error indicando que la puja debe ser mayor   |
-| Resultado real      | Puja rechazada con mensaje de validación                |
+| Caso de prueba      | Cierre de sesión                                        |
+| Objetivo            | Verificar que el usuario puede cerrar sesión correctamente |
+| Entradas            | Sesión iniciada                                         |
+| Pasos               | 1. Iniciar sesión<br>2. Hacer clic en el ícono o botón de perfil<br>3. Seleccionar "Cerrar sesión" |
+| Resultado esperado  | Usuario redirigido a la pantalla de inicio o login, sesión finalizada |
+| Resultado real      | Sesión cerrada correctamente, usuario deslogueado       |
 | Estado              | ✅ Pasó                                                 |
 
-### Caso de Prueba 10: Ganador de Subasta Después del Tiempo Límite
+ ### Caso de Prueba 9: Despliegue de la Aplicación en AWS
 
 | **Campo**           | **Descripción**                                         |
 |---------------------|---------------------------------------------------------|
-| Caso de prueba      | Determinación de ganador de subasta                     |
-| Objetivo            | Verificar que se identifica al ganador una vez finaliza la subasta |
-| Entradas            | Subasta: Laptop Dell (tiempo vencido)<br>Mayor puja: 450.00 |
-| Pasos               | 1. Esperar a que finalice el tiempo de subasta<br>2. Consultar resultado |
-| Resultado esperado  | Usuario con la puja más alta es mostrado como ganador   |
-| Resultado real      | Ganador asignado correctamente                          |
+| Caso de prueba      | Despliegue exitoso en AWS                               |
+| Objetivo            | Verificar que la aplicación web puede ser desplegada y accedida desde AWS |
+| Entradas            | Código fuente del frontend y backend, configuración de servidor EC2 |
+| Pasos               | 1. Subir archivos al servidor AWS<br>2. Configurar entorno (puertos, dependencias, .env)<br>3. Iniciar la aplicación<br>4. Acceder desde navegador |
+| Resultado esperado  | Aplicación accesible públicamente desde una IP o dominio de AWS |
+| Resultado real      | Aplicación desplegada exitosamente en AWS               |
 | Estado              | ✅ Pasó                                                 |
+
 
 
 
