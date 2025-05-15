@@ -15,6 +15,8 @@ Para garantizar la calidad del código y detectar errores antes de la ejecución
 
     Compatibilidad con editores: Soporte completo en VS Code, PyCharm y otros IDEs para análisis en tiempo real.
 
+La decisión de utilizar Pylint como herramienta de análisis estático la tomamos teniendo en cuenta estas caracteristicas, destacando por su capacidad para garantizar la calidad del código y detectar errores antes de la ejecución, apoyando buenas prácticas de desarrollo. Para el equipo es una herramienta sencilla de utilizar y amigable con el desarrollador.
+
 Configuración recomendada
 
 Inicialmente, se está utilizando la configuración por defecto de Pylint, con planes de personalización en un archivo .pylintrc para activar un modo estricto que refuerce reglas clave.
