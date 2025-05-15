@@ -1,0 +1,59 @@
+# Caso de Prueba 1: Registro de Usuario Exitoso
+
+| **Campo**           | **Descripción**                                         |
+|---------------------|---------------------------------------------------------|
+| Caso de prueba      | Registro de usuario exitoso                             |
+| Objetivo            | Verificar que un nuevo usuario puede registrarse       |
+| Entradas            | Nombre: Juan<br>Correo: juan@correo.com<br>Contraseña: 12345678 |
+| Pasos               | 1. Ir al formulario de registro<br>2. Ingresar datos<br>3. Hacer clic en "Crear cuenta" |
+| Resultado esperado  | Usuario registrado exitosamente y redirigido al dashboard |
+| Resultado real      | Usuario registrado correctamente, sesión iniciada      |
+| Estado              | ✅ Pasó                                                 |
+
+# Caso de Prueba 2: Creación y Personalización de Empresa
+
+| **Campo**           | **Descripción**                                         |
+|---------------------|---------------------------------------------------------|
+| Caso de prueba      | Creación y personalización de empresa                   |
+| Objetivo            | Verificar que un usuario puede crear y personalizar una empresa |
+| Entradas            | Nombre: Tienda Nova<br>Descripción: Productos de tecnología y hogar<br>Logo: logo.png |
+| Pasos               | 1. Iniciar sesión<br>2. Ir a "Crear empresa"<br>3. Ingresar datos<br>4. Guardar |
+| Resultado esperado  | Empresa creada con información personalizada visible    |
+| Resultado real      | Empresa creada correctamente, datos guardados           |
+| Estado              | ✅ Pasó                                                 |
+
+# Caso de Prueba 3: Personalización del Perfil de Usuario
+
+| **Campo**           | **Descripción**                                         |
+|---------------------|---------------------------------------------------------|
+| Caso de prueba      | Personalización del perfil de usuario                   |
+| Objetivo            | Asegurar que el usuario puede editar su información     |
+| Entradas            | Foto: foto.jpg<br>Nombre de usuario: juan_nuevo         |
+| Pasos               | 1. Iniciar sesión<br>2. Ir a "Mi perfil"<br>3. Cambiar datos<br>4. Guardar |
+| Resultado esperado  | Cambios reflejados en el perfil del usuario             |
+| Resultado real      | Datos actualizados correctamente                        |
+| Estado              | ✅ Pasó                                                 |
+
+# Caso de Prueba 4: Agregar Producto a Catálogo de la Empresa
+
+| **Campo**           | **Descripción**                                         |
+|---------------------|---------------------------------------------------------|
+| Caso de prueba      | Personalización del perfil de usuario                   |
+| Objetivo            | Asegurar que el usuario puede editar su información     |
+| Entradas            | Foto: foto.jpg<br>Nombre de usuario: juan_nuevo         |
+| Pasos               | 1. Iniciar sesión<br>2. Ir a "Mi perfil"<br>3. Cambiar datos<br>4. Guardar |
+| Resultado esperado  | Cambios reflejados en el perfil del usuario             |
+| Resultado real      | Datos actualizados correctamente                        |
+| Estado              | ✅ Pasó                                                 |
+
+# Caso de Prueba 5: Visualización de Catálogo por Parte del Usuario
+
+| **Campo**           | **Descripción**                                         |
+|---------------------|---------------------------------------------------------|
+| Caso de prueba      | Visualización de catálogo de empresa                    |
+| Objetivo            | Verificar que el usuario puede ver productos de empresas |
+| Entradas            | N/A                                                     |
+| Pasos               | 1. Iniciar sesión<br>2. Ir a listado de empresas<br>3. Seleccionar una empresa<br>4. Ver catálogo |
+| Resultado esperado  | Se muestra el catálogo con productos disponibles        |
+| Resultado real      | Catálogo cargado y visible correctamente                |
+| Estado              | ✅ Pasó                                                 |
