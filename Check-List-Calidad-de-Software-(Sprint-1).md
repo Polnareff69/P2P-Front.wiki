@@ -30,7 +30,7 @@ Inicialmente, se está utilizando la configuración por defecto de Pylint, con p
 ## 1. Nombres de clase deben usar PascalCase
 
 ```python
-# ❌ Incorrecto
+#  Incorrecto
 class companyService:
 ```
 
@@ -64,7 +64,7 @@ def createCompanyWithUser(...):
 ## 3. Tipos incorrectos en las anotaciones
 
 ```python
-# ❌ Incorrecto
+#  Incorrecto
 def deleteCompanies(id : uuid):
 ```
 
@@ -81,7 +81,7 @@ def delete_companies(id: uuid.UUID):
 ## 4. Variables con nombres en CamelCase
 
 ```python
-# ❌ Incorrecto
+#  Incorrecto
 companyUpdate = ...
 ```
 
@@ -98,7 +98,7 @@ company_update = ...
 ## 5. Módulos importados no utilizados
 
 ```python
-# ❌ Incorrecto (si Product no se usa)
+#  Incorrecto (si Product no se usa)
 from Models.products import Product  # unused-import
 ```
 
@@ -130,7 +130,7 @@ Con estos resultados pordemos hacer las modificaciones pertinentes y avanzar en 
 | Se hace seguimiento de estilo, errores y convenciones                   | ✅       |
 | El formateo automático con herramientas como Black está considerado     | ⚠️       |
 
-# ✅ Checklist de Calidad del Software – Análisis Estático con Dart Analyzer + flutter format
+#  Checklist de Calidad del Software – Análisis Estático con Dart Analyzer + flutter format
 
 ###  Herramienta seleccionada: `Dart Analyzer` + `flutter format`
 
@@ -171,7 +171,7 @@ Se eligió **Dart Analyzer** junto con **flutter format** para análisis estáti
 
 ---
 
-## ✅ Conclusión
+## Resumen
 
 El proyecto Flutter cumple con los criterios de calidad usando las herramientas oficiales:
 
