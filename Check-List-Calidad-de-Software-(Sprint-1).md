@@ -128,3 +128,60 @@ Con estos resultados pordemos hacer las modificaciones pertinentes y avanzar en 
 | Se hace seguimiento de estilo, errores y convenciones                   | ✅       |
 | El formateo automático con herramientas como Black está considerado     | ⚠️       |
 
+# ✅ Checklist de Calidad del Software – Análisis Estático con Dart Analyzer + flutter format
+
+###  Herramienta seleccionada: `Dart Analyzer` + `flutter format`
+
+---
+
+##  Justificación de elección
+
+Se eligió **Dart Analyzer** junto con **flutter format** para análisis estático y formateo del código Flutter, porque:
+
+- **Integración oficial**: Son herramientas nativas del SDK de Dart y Flutter, garantizando máxima compatibilidad.
+- **Detección temprana de errores**: Detecta errores de sintaxis, uso incorrecto de tipos, malas prácticas y problemas de rendimiento en tiempo de desarrollo.
+- **Cumplimiento de estándares**: Refuerza las mejores prácticas recomendadas para Flutter mediante el paquete `flutter_lints`.
+- **Configurabilidad**: Permite ajustar reglas y configuraciones a través del archivo `analysis_options.yaml`.
+- **Formateo automático**: `flutter format` mantiene el código limpio, consistente y legible sin esfuerzo manual.
+- **Integración con IDEs**: Compatible con VS Code, Android Studio y otros, mostrando alertas en tiempo real.
+- **Automatización CI/CD**: Se puede integrar en pipelines para evitar que código con errores o mal formateado sea fusionado.
+
+---
+
+## Configuración utilizada
+
+- Se usa el paquete `flutter_lints` para aplicar las reglas recomendadas por la comunidad Flutter.
+- Se configura un archivo `analysis_options.yaml` para habilitar reglas estrictas y personalizadas.
+- Se usa `flutter format` para formateo automático del código antes de hacer commits o en pipelines CI.
+
+---
+
+## 📊 Resultados comunes y recomendaciones
+
+| Error o advertencia típica                   | Descripción                                                   | Corrección recomendada                         |
+|---------------------------------------------|---------------------------------------------------------------|-----------------------------------------------|
+| ❌ Nombres de clases y variables no convencionales | Dart recomienda UpperCamelCase para clases, lowerCamelCase para variables y métodos. | Ajustar nombres para seguir convención Dart. |
+| ❌ Variables no usadas                        | Variables declaradas pero no utilizadas en el código.          | Eliminar variables no usadas o usarlas.       |
+| ❌ Falta de documentación                     | Clases, métodos o funciones sin documentación/documentación insuficiente. | Añadir docstrings para mejorar mantenibilidad.|
+| ❌ Uso inadecuado de tipos                    | Variables o parámetros con tipos incorrectos o no definidos.   | Definir tipos claros y compatibles.           |
+| ❌ Código no formateado correctamente         | Código con indentaciones o espacios inconsistentes.             | Ejecutar `flutter format` para corregir.      |
+| ❌ Uso de paquetes o APIs obsoletas            | Dependencias o llamadas a métodos deprecated.                   | Actualizar a versiones o métodos recomendados.|
+
+---
+
+## ✅ Conclusión
+
+El proyecto Flutter cumple con los criterios de calidad usando las herramientas oficiales:
+
+| Criterio                                                                          | Cumplido |
+|----------------------------------------------------------------------------------|----------|
+| Se usa una herramienta de análisis estático documentada                         | ✅       |
+| Se justifica su elección y se describen sus ventajas                           | ✅       |
+| Se detectan y documentan errores comunes con sugerencias de corrección         | ✅       |
+| Se aplica una configuración personalizada (`analysis_options.yaml`)            | ✅       |
+| Se hace seguimiento de estilo, errores y convenciones con `flutter format`     | ✅       |
+| El formateo automático con `flutter format` está integrado                      | ✅       |
+
+---
+
+
