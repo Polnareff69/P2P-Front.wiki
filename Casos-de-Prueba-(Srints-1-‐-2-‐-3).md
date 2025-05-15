@@ -17,7 +17,7 @@
 | Caso de prueba      | Creación y personalización de empresa                   |
 | Objetivo            | Verificar que un usuario puede crear y personalizar una empresa |
 | Entradas            | Nombre: Tienda Nova<br>Descripción: Productos de tecnología y hogar<br>Logo: logo.png |
-| Pasos               | 1. Iniciar sesión<br>2. Ir a "Crear empresa"<br>3. Ingresar datos<br>4. Guardar |
+| Pasos               | 1. Registrarse<br>2. Ir a "Emprender"<br>3. Ingresar datos<br>4. Crear Empresa.<br>5. Personalización de Empresa|
 | Resultado esperado  | Empresa creada con información personalizada visible    |
 | Resultado real      | Empresa creada correctamente, datos guardados           |
 | Estado              | ✅ Pasó                                                 |
