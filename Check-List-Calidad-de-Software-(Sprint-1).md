@@ -156,7 +156,7 @@ Se eligió **Dart Analyzer** junto con **flutter format** para análisis estáti
 
 ---
 
-## 📊 Resultados comunes y recomendaciones
+## 📊 Resultados y recomendaciones
 
 | Error o advertencia típica                   | Descripción                                                   | Corrección recomendada                         |
 |---------------------------------------------|---------------------------------------------------------------|-----------------------------------------------|
