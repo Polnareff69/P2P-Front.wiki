@@ -60,3 +60,9 @@ Cada pregunta se responde con una escala de 1 a 5:
 **Promedio total (13 usuarios):** `81.5`  
 
 **Interpretación:** Según la escala de Bangor et al., una puntuación superior a **68** indica una **buena experiencia de usuario**. El sistema es percibido como usable, eficiente e intuitivo.
+
+| Métrica evaluada | Criterio mínimo |
+|------------------|------------------|
+| Finalización exitosa de tareas | Al menos 70% de los usuarios por perfil completan las tareas sin ayuda |
+| Tiempo promedio aceptable | Cada tarea se completa en el tiempo estimado |
+| Puntuación SUS | 81.5 ≥ 68 (experiencia positiva) |
