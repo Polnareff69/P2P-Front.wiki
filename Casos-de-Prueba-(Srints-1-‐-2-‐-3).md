@@ -15,11 +15,11 @@
 | **Campo**           | **Descripción**                                         |
 |---------------------|---------------------------------------------------------|
 | Caso de prueba      | Creación y personalización de negocio                   |
-| Objetivo            | Verificar que un usuario puede crear y personalizar una empresa |
+| Objetivo            | Verificar que un usuario puede crear y personalizar un negocio|
 | Entradas            | Nombre: Tienda Nova<br>Descripción: Productos de tecnología y hogar<br>Logo: logo.png |
 | Pasos               | 1. Registrarse<br>2. Ir a "Emprender"<br>3. Ingresar datos<br>4. Crear Empresa.<br>5. Personalización de Negocio|
-| Resultado esperado  | Empresa creada con información personalizada visible    |
-| Resultado real      | Empresa creada correctamente, datos guardados           |
+| Resultado esperado  | Negocio creado con información personalizada visible    |
+| Resultado real      | Negocio creado correctamente, datos guardados           |
 | Estado              | ✅ Pasó                                                 |
 
 # Caso de Prueba 3: Personalización del Perfil de Usuario
