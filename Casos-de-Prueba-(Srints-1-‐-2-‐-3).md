@@ -34,15 +34,15 @@
 | Resultado real      | Datos actualizados correctamente                        |
 | Estado              | ✅ Pasó                                                 |
 
-# Caso de Prueba 4: Agregar Producto a Catálogo de la Empresa
+# Caso de Prueba 4: Agregar Producto a Catálogo del Negocio
 
 | **Campo**           | **Descripción**                                         |
 |---------------------|---------------------------------------------------------|
 | Caso de prueba      | Personalización del perfil de usuario                   |
 | Objetivo            | Asegurar que el usuario puede editar su información     |
 | Entradas            | Foto: foto.jpg<br>Nombre de usuario: juan_nuevo         |
-| Pasos               | 1. Iniciar sesión<br>2. Ir a "Mi perfil"<br>3. Cambiar datos<br>4. Guardar |
-| Resultado esperado  | Cambios reflejados en el perfil del usuario             |
+| Pasos               | 1. Iniciar sesión<br>2. Ir a "Mi perfil"<br>3. Subir Producto<br>4. Tap en cuadro con '+'<br>5. Poner datos<br>6. Ofertar |
+| Resultado esperado  | Cambios reflejados en el catalogo del vendedor          |
 | Resultado real      | Datos actualizados correctamente                        |
 | Estado              | ✅ Pasó                                                 |
 
@@ -50,10 +50,10 @@
 
 | **Campo**           | **Descripción**                                         |
 |---------------------|---------------------------------------------------------|
-| Caso de prueba      | Visualización de catálogo de empresa                    |
-| Objetivo            | Verificar que el usuario puede ver productos de empresas |
+| Caso de prueba      | Visualización de catálogo del negocio                    |
+| Objetivo            | Verificar que el usuario puede ver productos de negocios |
 | Entradas            | N/A                                                     |
-| Pasos               | 1. Iniciar sesión<br>2. Ir a listado de empresas<br>3. Seleccionar una empresa<br>4. Ver catálogo |
+| Pasos               | 1. Iniciar sesión<br>2. Tap en el menú<br>3. Ir a Negocios<br>4. Seleccionar un negocio<br>5. Ver catálogo |
 | Resultado esperado  | Se muestra el catálogo con productos disponibles        |
 | Resultado real      | Catálogo cargado y visible correctamente                |
 | Estado              | ✅ Pasó                                                 |
