@@ -56,7 +56,7 @@ Se realizará una prueba remota con **usuarios representativos** utilizando:
    - Registro de tiempos y observaciones
    - Preguntas intermedias según contexto
 4. **Cierre:**
-   - Cuestionario SUS (enlace al formulario)
+   - Cuestionario SUS (https://docs.google.com/forms/d/e/1FAIpQLSeRcFZoPtjKfQEzbJNg-XWOwY6M0-y3z99_0uc_OszPp_AbjA/viewform?usp=dialog)
    - Comentarios finales
    - Agradecimiento
 
