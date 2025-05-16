@@ -13,6 +13,7 @@
 | Despliegue de la app en AWS                    | Manual, E2E                                  | Verificar que el sistema sea accesible públicamente desde servidores en la nube. Implica configuración, seguridad y entorno de producción.            |
 | Instalación y ejecución del APK en Android     | Manual, E2E                                  | Asegurar que la app móvil se puede instalar en dispositivos Android, inicia correctamente y mantiene conexión con backend.                            |
 
+
 ============================= test session starts =============================
 platform win32 -- Python 3.13.2, pytest-8.3.5, pluggy-1.6.0
 rootdir: D:\JJ\P2P-Back
@@ -25,7 +26,7 @@ company_automatic_test.py ...FF                                          [100%]
 _____________________________ test_delete_company _____________________________
 
     def test_delete_company():
-        company_id = "un_uuid_valido_aqui"  # Pon el UUID de una compañía que exista en la base de datos para probar
+        company_id = "un_uuid_valido_aqui"  # Pon el UUID de una compa├▒├¡a que exista en la base de datos para probar
     
         response = client.delete(f"/company/{company_id}")
 >       assert response.status_code == 200
@@ -36,7 +37,7 @@ company_automatic_test.py:43: AssertionError
 __________________________ test_get_company_products __________________________
 
     def test_get_company_products():
-        company_id = "un_uuid_valido_aqui"  # Pon un UUID válido de compañía
+        company_id = "un_uuid_valido_aqui"  # Pon un UUID v├ílido de compa├▒├¡a
     
         response = client.get(f"/company/products/{company_id}")
 >       assert response.status_code == 200
