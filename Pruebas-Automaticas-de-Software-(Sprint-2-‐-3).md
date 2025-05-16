@@ -13,7 +13,6 @@
 | Despliegue de la app en AWS                    | Manual, E2E                                  | Verificar que el sistema sea accesible públicamente desde servidores en la nube. Implica configuración, seguridad y entorno de producción.            |
 | Instalación y ejecución del APK en Android     | Manual, E2E                                  | Asegurar que la app móvil se puede instalar en dispositivos Android, inicia correctamente y mantiene conexión con backend.                            |
 
-
 ============================= test session starts =============================
 platform win32 -- Python 3.13.2, pytest-8.3.5, pluggy-1.6.0
 rootdir: D:\JJ\P2P-Back
@@ -84,3 +83,4 @@ company_automatic_test.py::test_update_company
 FAILED company_automatic_test.py::test_delete_company - assert 422 == 200
 FAILED company_automatic_test.py::test_get_company_products - assert 422 == 200
 ================== 2 failed, 3 passed, 25 warnings in 1.47s ===================
+
