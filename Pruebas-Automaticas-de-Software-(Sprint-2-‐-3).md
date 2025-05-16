@@ -84,3 +84,10 @@ FAILED company_automatic_test.py::test_delete_company - assert 422 == 200
 FAILED company_automatic_test.py::test_get_company_products - assert 422 == 200
 ================== 2 failed, 3 passed, 25 warnings in 1.47s ===================
 
+
+![image](https://github.com/user-attachments/assets/35c21c65-f16d-4884-8f63-aa07e6ddae9f)
+![image](https://github.com/user-attachments/assets/6386cc52-f452-4d71-b6fa-f0e4c7bc7584)
+![image](https://github.com/user-attachments/assets/6e592d6b-4234-481a-952e-497dfee4fbe6)
+![image](https://github.com/user-attachments/assets/738f6b3b-4fd4-4ce1-9353-1250b5b54d32)
+
+
