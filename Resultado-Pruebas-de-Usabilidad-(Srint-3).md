@@ -45,7 +45,7 @@ Cada pregunta se responde con una escala de 1 a 5:
 |------------------|------------------|-------------------------|------------------------------------------------------------------------|
 | Estudiante #1     | Comprador        | 82.5                    | “Todo fue bastante intuitivo, incluso la compra se sintió fluida.”     |
 | Estudiante #2     | Comprador        | 75.0                    | “Buscar productos es rápido, aunque no vi muchos filtros.”             |
-| Estudiante #3     | Comprador        | 77.5                    | “Me gustó el diseño limpio, aunque el carrito se escondía un poco.”    |
+| Estudiante #3     | Comprador        | 77.5                    | “Me gustó el diseño limpio”    |
 | Estudiante #4     | Comprador        | 87.5                    | “Publicar fue muy sencillo, lo haría sin ayuda.”                        |
 | Estudiante #5     | Comprador        | 70.0                    | “La navegación en el catálogo podría mejorar.”                         |
 | Emprendedor #1    | Emprendedor      | 80.0                    | “Agregar productos fue fácil, pero me costó cambiar el logo.”          |
