@@ -106,4 +106,5 @@ U-Market es una aplicación móvil que permite a los estudiantes universitarios 
 - Opciones de pago por destacar productos.
 - Comisión por transacciones seguras dentro de la plataforma.
 
-## Documento base: [Esquema Plan De Negocios.docx](https://github.com/user-attachments/files/20111195/Esquema.Plan.De.Negocios.docx)
+## Documento base: [Esquema Plan De Negocios.docx](https://github.com/user-attachments/files/20378800/Esquema.Plan.De.Negocios.docx)
+
