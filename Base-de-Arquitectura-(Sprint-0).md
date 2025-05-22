@@ -25,17 +25,17 @@ El alcance para nuestro MVP es entregar un sistema de comercio completo con la v
 - **Vista Lógica - Diagrama de Clases de Diseño**
 
 El diagrama de clases de diseño está disponible en:
-https://www.figma.com/board/MriAZGsSw9WTin6UbEBWlI/Diagramas?node-id=0-1&p=f&t=Z5ESHCx5KFZdJzla-0
+https://www.figma.com/board/MriAZGsSw9WTin6UbEBWlI/Diagramas?node-id=0-1&t=fmlB2sYjdx2SxRbF-1
 
 - **Vista Lógica - Diagrama Entidad-Relación (Modelo de datos o de persistencia)**
 
 El diagrama entidad-relación esta disponible en:
-https://www.figma.com/board/MriAZGsSw9WTin6UbEBWlI/Diagramas?node-id=0-1&p=f&t=Z5ESHCx5KFZdJzla-0
+https://www.figma.com/board/MriAZGsSw9WTin6UbEBWlI/Diagramas?node-id=0-1&t=fmlB2sYjdx2SxRbF-1
 
 - **Vista física-Modelo de arquitectura (C4, componentes, despliegue)**
 
 El diagrama de componentes del sistema está disponible en:
-https://www.figma.com/board/MriAZGsSw9WTin6UbEBWlI/Diagramas?node-id=0-1&p=f&t=Z5ESHCx5KFZdJzla-0
+https://www.figma.com/board/MriAZGsSw9WTin6UbEBWlI/Diagramas?node-id=0-1&t=fmlB2sYjdx2SxRbF-1
 
 ### 3. **DIMENSIÓN DEL SISTEMA**
 
