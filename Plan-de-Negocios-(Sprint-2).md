@@ -22,19 +22,21 @@
 
 (Los valores usados para esta seccion son hipoteticos, generosos y realistas, basados en nuestro conocimiento y contexto actual)
 
-### Presupuesto Pre-Operacional
+### Presupuesto Pre-Operacional (COP)
 
-| **RUBROS**                 | **Propio (equipo emprendedor)**  | **Otras fuentes**                      |
-|----------------------------|----------------------------------|----------------------------------------|
-| PERSONAL                   | $5.000.000                       | $0                                     | 
-| EQUIPOS                    | $20.000.000                      | $0                                     | 
-| SOFTWARE                   | $0 (open-source)                 | $0                                     |
-| MATERIALES                 | $200.000                         | $0                                     | 
-| MATERIAL BIBLIOGRÁFICO     | $0                               | $0                                     | 
-| REGISTRO DE SOFTWARE       | $500.000                         | $0                                     | 
-| SERVICIOS TÉCNICOS         | $1.000.000                       | $0                                     |
-| VIAJES                     | $0                               | $0                                     | 
-| **TOTAL**                  | **$2.200.000**                   | **$0**                                 |
+| **RUBROS**                                | **Propio (equipo emprendedor)** | **Otras fuentes (Convocatoria UniEmprende)** | **TOTAL**     |
+|-------------------------------------------|----------------------------------|----------------------------------------------|---------------|
+| PERSONAL (desarrollo y diseño inicial)    | $5.000.000                       | $2.000.000                                   | $7.000.000    |
+| EQUIPOS (computadores, periféricos)       | $20.000.000                      | $0                                           | $20.000.000   |
+| SOFTWARE (herramientas de diseño/prototipo)| $200.000                         | $300.000                                     | $500.000      |
+| MATERIALES (papelería, impresiones)       | $200.000                         | $0                                           | $200.000      |
+| SALIDAS DE CAMPO (validación en universidades) | $0                          | $300.000                                     | $300.000      |
+| MATERIAL BIBLIOGRÁFICO (libros, artículos)| $100.000                         | $0                                           | $100.000      |
+| REGISTRO DE SOFTWARE (Derechos de autor)  | $500.000                         | $0                                           | $500.000      |
+| SERVICIOS TÉCNICOS (asesoría legal/UX)    | $1.000.000                       | $1.000.000                                   | $2.000.000    |
+| VIAJES (reuniones, eventos, ferias)       | $0                               | $500.000                                     | $500.000      |
+| **TOTAL**                                 | **$27.000.000**                  | **$4.100.000**                                | **$31.100.000** |
+
 
 ### Presupuesto de la Operacion 
 
