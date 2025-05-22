@@ -26,14 +26,13 @@
 
 | **RUBROS**                 | **Propio (equipo emprendedor)**  | **Otras fuentes**                      |
 |----------------------------|----------------------------------|----------------------------------------|
-| PERSONAL                   | $0                               | $0                                     | 
-| EQUIPOS                    | $2.000.000                       | $0                                     | 
+| PERSONAL                   | $5.000.000                       | $0                                     | 
+| EQUIPOS                    | $20.000.000                      | $0                                     | 
 | SOFTWARE                   | $0 (open-source)                 | $0                                     |
 | MATERIALES                 | $200.000                         | $0                                     | 
-| SALIDAS DE CAMPO           | $0                               | $0                                     | 
 | MATERIAL BIBLIOGRÁFICO     | $0                               | $0                                     | 
-| REGISTRO DE SOFTWARE       | $0                               | $0                                     | 
-| SERVICIOS TÉCNICOS         | $0                               | $0                                     |
+| REGISTRO DE SOFTWARE       | $500.000                         | $0                                     | 
+| SERVICIOS TÉCNICOS         | $1.000.000                       | $0                                     |
 | VIAJES                     | $0                               | $0                                     | 
 | **TOTAL**                  | **$2.200.000**                   | **$0**                                 |
 
